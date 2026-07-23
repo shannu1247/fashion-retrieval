@@ -1,0 +1,10 @@
+# ── Core (required) ─────────────────────────
+pillow
+numpy
+faiss-cpu
+scikit-learn
+opencv-python<5
+
+# ── CLIP Encoder (requires internet for first model download) ──
+open_clip_torch
+torch

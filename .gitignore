@@ -1,0 +1,17 @@
+# Python / Environment
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Large dataset & dynamic generated artifacts / models
+val_test2020/
+results/
+assets/
+
+# IDE / OS specific
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
