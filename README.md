@@ -73,6 +73,15 @@ Edit `.env` to point to your images directory:
 ```
 IMAGES_DIR=C:\path\to\val_test2020\test
 ```
+## Dataset
+
+The dataset is not included in this repository due to its size.
+
+You can download it from Google Drive:
+
+📂 **Dataset:**  
+https://drive.google.com/drive/folders/1mrVACQqvnlbTTBGZws0BxyOz3BsvW5QR?usp=sharing
+
 
 ### 3. Build the index
 
